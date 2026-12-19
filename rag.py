@@ -83,5 +83,5 @@ Say which file the answer comes from.
 Question: {question}"""
 
     client = genai.Client()
-    response = client.models.generate_content(model="gemini-flash-latest", contents=prompt)
+    response = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
     return response.text
